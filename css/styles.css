@@ -41,6 +41,7 @@ body {
 
 .yellowacent {
   color: #FFAA00;
+  font-weight: bold;
 }
 
 .white {
@@ -88,17 +89,8 @@ body {
   height: 38rem;
 }
 
-.white {
-  color: white;
-}
-
 .banner h2 {
-  color: #A3D9A5
-}
-
-.yellowacent {
-  color: #FFAA00;
-  font-weight: bold;
+  color: #A3D9A5;
 }
 
 .banner p {
@@ -189,9 +181,8 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding-top: 3rem;
+  padding: 3rem 0;
   gap: 2rem;
-
 }
 
 .section1 {
@@ -222,4 +213,131 @@ body {
 
 .section2 img {
   border-radius: 2rem;
+}
+
+.article2 {
+  background-color: #003366;
+  padding: 3rem;
+  justify-content: center;
+}
+
+.section-2a {
+  padding-left: 23rem;
+}
+
+.section-2b {
+  display: flex;
+  justify-content: center;
+  gap: 2.2rem;
+}
+
+.section-2b p {
+  font-size: 1.2rem;
+}
+
+.gray {
+  color: gray;
+}
+
+.section-2b1 {
+  background-color: white;
+  border-radius: 2rem;
+  flex-basis: 20%;
+  padding: 1.3rem;
+}
+
+.section-2b2 {
+  background-color: white;
+  border-radius: 2rem;
+  flex-basis: 20%;
+  padding: 1.3rem;
+}
+
+.section-2b3 {
+  background-color: white;
+  border-radius: 2rem;
+  flex-basis: 20%;
+  padding: 1.3rem;
+}
+
+.section-3a {
+  padding-left: 24.5rem;
+}
+
+.padding-rp {
+  margin-right: 55rem;
+}
+
+.article3 {
+  padding: 3rem 0;
+}
+
+.section-3a p {
+  font-size: 1.2rem;
+}
+
+.section-3b {
+  display: flex;
+}
+
+.section-3b {
+  display: flex;
+  justify-content: center;
+  gap: 2.2rem;
+}
+
+.section-3b1 p {
+  font-size: 1.2rem;
+}
+
+.section-3b1 ul {
+  padding-left: 1.5rem;
+  font-size: 1.2rem;
+}
+
+.section-3b2 p {
+  font-size: 1.2rem;
+}
+
+.section-3b2 ul {
+  padding-left: 1.5rem;
+  font-size: 1.2rem;
+}
+
+.section-3b3 p {
+  font-size: 1.2rem;
+}
+
+.section-3b3 ul {
+  padding-left: 1.5rem;
+  font-size: 1.2rem;
+}
+
+.section-3b1 {
+  flex-basis: 20%;
+  border: solid #D9D9D9 .1rem;
+  padding: 1.5rem 1.5rem 3.5rem 1.5rem;
+  border-radius: 1rem;
+}
+
+.section-3b2 {
+  flex-basis: 20%;
+  border: solid #D9D9D9 .1rem;
+  padding: 1.5rem 1.5rem 3.5rem 1.5rem;
+  border-radius: 1rem;
+}
+
+.section-3b3 {
+  flex-basis: 20%;
+  border: solid #D9D9D9 .1rem;
+  padding: 1.5rem 1.5rem 3.5rem 1.5rem;
+  border-radius: 1rem;
+}
+
+.icon-3 {
+  background-color: #A3D9A5;
+  color: #003366;
+  margin-right: 20rem;
+  padding: 1rem 1.5rem;
+  border-radius: 1rem;
 }
